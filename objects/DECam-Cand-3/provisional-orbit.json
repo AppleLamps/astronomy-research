@@ -1,0 +1,37 @@
+{
+  "candidate": "Cand 3 / fresh_211_cand3_unidentified",
+  "observatory_code": "W84",
+  "designation": null,
+  "model": "Heliocentric N-body, DE440s planetary ephemeris, topocentric observing positions, and light time",
+  "reference_frame": "ICRF equatorial state vector, J2000 ecliptic orbital elements",
+  "epoch_tdb_iso": "2014-04-25T02:30:17.611",
+  "epoch_mjd_tdb": 56772.10437049785,
+  "heliocentric_state_au_au_per_day": [
+    [
+      -8.76060832635316,
+      -5.5066424283328175,
+      -2.512797682700745
+    ],
+    [
+      0.0038655369004883533,
+      -0.0029392189579980823,
+      -0.003436278390865653
+    ]
+  ],
+  "osculating_elements": {
+    "a_au": 14.656348807510735,
+    "e": 0.30602001461565403,
+    "i_deg": 19.79265754602476,
+    "longitude_ascending_node_deg": 32.91623040339936,
+    "argument_perihelion_deg": 217.84927209985634,
+    "mean_anomaly_deg": 341.20285867048756,
+    "perihelion_au": 10.171212731224177,
+    "aphelion_au": 19.141484883797293,
+    "keplerian_period_years": 56.10979582554327
+  },
+  "n": 26,
+  "nights": 7,
+  "arc_days": 381.8429626788784,
+  "rms_per_coordinate_arcsec": 0.07118821348413745,
+  "warning": "Values are a provisional fit to archival astrometry; not an MPC orbit or discovery designation."
+}

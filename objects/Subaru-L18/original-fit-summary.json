@@ -1,0 +1,18 @@
+{
+  "provisional_fit_only": true,
+  "link_id": "L18",
+  "itf_designations": [
+    "H340046",
+    "H344084",
+    "H480823"
+  ],
+  "rms_arcsec": 0.16024900853601576,
+  "n_det": 11,
+  "arc_days": 34.95751999999629,
+  "r_au": 36.61230879444735,
+  "geocentric_distance_au": 35.73390949078219,
+  "a_au": 118.46284921840432,
+  "e": 0.7407562518347198,
+  "inc_ecliptic_deg": 24.54844527969413,
+  "H_rough": 9.42
+}

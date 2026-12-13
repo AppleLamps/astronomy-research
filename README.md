@@ -2,6 +2,10 @@
 
 An object-by-object archive of archival sky searches, independent recoveries, and orbital follow-up. Each object has its own folder. Official designations are used when known; provisional research labels are retained for cross-reference.
 
+## Earlier astronomy findings
+
+Browse the [earlier findings index](projects/earlier-findings.md) for DECam, TESS/ZTF, Subaru, Roman, Rubin and Gaia investigations. The index separates documented recoveries, unresolved moving-object candidates and stellar companion hypotheses. Where verified source files were available, the object folders include the observation or fit records and telescope images.
+
 ## Rubin Wave 6
 
 Four 2026 Rubin tracks independently recovered four **already-designated** trans-Neptunian objects. This work linked **24 later Rubin detections** and extended all four orbits. The strongest result links an unassigned **2023 Subaru tracklet** to [2025 NH193](objects/2025-NH193/), extending its observed arc from 21 days to 2.9 years. This archive reports new associations and follow-up, not new-object discovery claims.
