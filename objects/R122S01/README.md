@@ -2,6 +2,8 @@
 
 **Previously reported retrograde object**
 
+**What this project added:** Tested Neptune’s 1:1 resonance: the best fit and 24 of 25 alternatives did not stay locked.
+
 The Rubin alerts independently recover the retrograde body previously reported as R122S01 by V. G. Gurkan and also linked as H010265 by Anton Sibilev. No MPC designation was identified in the checks at the time. It is distinct from R631 / 2026 DS78. The fit uses 46 detections on 25 UTC nights over 71.94 days: a ≈ 29.99 AU, e ≈ 0.335, i ≈ 136.31°, and r ≈ 25.02 AU at the observation epoch. Fitting earlier observations predicted 16 withheld detections to 0.27″ RMS. Conditional diameter: about 47 km at 10% albedo.
 
 The nominal solution and nearly all trials did not remain locked to Neptune in the 1:1 test. A later footprint match such as visit 2026103000095 is an image to check, not a detection. The astrometry export included here uses UTC corrected from Rubin's TAI.

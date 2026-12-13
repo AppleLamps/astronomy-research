@@ -1,10 +1,10 @@
 # Apple Lamps’ Astronomy Research
 
-An object-by-object archive of archival sky searches, independent recoveries, and orbital follow-up. Each object has its own folder. Official designations are used when known; provisional research labels are retained for cross-reference.
+An object-by-object archive of this project’s astronomy contributions. Each folder adds observations, an archival linkage, an orbit extension, or an independent test that changes what the evidence supports. A catalog match or repeat recovery alone is not included. Official designations are used when known; provisional research labels are retained for cross-reference.
 
 ## Earlier astronomy findings
 
-Browse the [earlier findings index](projects/earlier-findings.md) for DECam, TESS/ZTF, Subaru, Roman, Rubin and Gaia investigations. The index separates documented recoveries, unresolved moving-object candidates and stellar companion hypotheses. Where verified source files were available, the object folders include the observation or fit records and telescope images.
+Browse the [earlier findings index](projects/earlier-findings.md) for DECam, TESS/ZTF, Subaru, Roman, Rubin and Gaia investigations. The index separates previously reported objects with added follow-up, unresolved moving-object candidates, and stellar companion hypotheses. Where verified source files were available, the object folders include the observation or fit records and telescope images.
 
 ## Rubin Wave 6
 

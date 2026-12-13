@@ -2,6 +2,8 @@
 
 **Cataloged stellar system; companion hypothesis unconfirmed**
 
+**What this project added:** Used UKIRT infrared flux to test ordinary-star alternatives and archival photometry to check for deep eclipses.
+
 Gaia DR3 already recorded the orbit. The visible star has a velocity semi-amplitude of about 75 km/s. Archival ZTF/TESS data showed no repeatable deep eclipse in the sampled observations, and an ordinary two-star companion model overpredicts the UKIRT infrared flux under the tested assumptions. The inferred mass is consistent with more than one kind of remnant. There is no independently verified second set of spectral lines or compact-object identification.
 
 ## Data in this folder

@@ -2,6 +2,8 @@
 
 **Designated object; independent orbit extension**
 
+**What this project added:** Added ten 2026 detections, extending the fit to about 492 days and replacing the extreme short-arc solution.
+
 Wave 5 recovered ten later Rubin observations. A joint fit with 14 published 2025 positions gives about 0.122″ sky-plane RMS, a ≈ 44.91 AU, e ≈ 0.116 and i ≈ 0.46°. The second season favors an ordinary low-inclination outer Solar System orbit rather than the very large semimajor axis in the 37-day catalog fit used for comparison.
 
 ## Sources

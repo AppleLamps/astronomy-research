@@ -2,6 +2,8 @@
 
 **Cataloged stellar system; companion hypothesis unconfirmed**
 
+**What this project added:** Refit the velocities and checked GALEX: the likely NUV detection did not require a hot companion; FUV was not detected.
+
 The 29 velocities support a period near 344 days without the astrometric portion of the Gaia fit. Its conditional secondary mass varies from 1.35 to 1.51 solar masses across primary-mass models. A likely archival GALEX NUV counterpart does not require a hot companion; FUV was not detected. A massive white dwarf, neutron star or unresolved system remains possible. The project audit subsequently found prior public candidate reporting for this exact Gaia source.
 
 ## Data in this folder
