@@ -2,7 +2,7 @@
 
 An object-by-object record of what we added to public astronomy data: new measurements, archival linkages, longer observing arcs, or tests that changed the interpretation. A catalog match or repeat recovery alone does not qualify.
 
-[Rubin Wave 6](#rubin-wave-6) · [Other reported objects](#other-previously-reported-objects) · [Moving-object candidates](#moving-object-candidates) · [Stellar companions](#stellar-companions) · [Files and verification](#files-and-verification)
+[Rubin Wave 6](#rubin-wave-6) · [Other reported objects](#other-previously-reported-objects) · [Moving-object candidates](#moving-object-candidates) · [Stellar companions](#stellar-companions) · [Galaxies](#galaxies) · [Files and verification](#files-and-verification)
 
 ## Rubin Wave 6
 
@@ -85,6 +85,17 @@ The stars are cataloged; none of these studies identifies a confirmed compact re
 | [TIC 94634801 · red giant](objects/Gaia-5369309453349923456/) | Binary with a model-dependent companion mass. | Refit Gaia velocities and used TESS pixels to rule out the apparent oscillation as a reliable mass indicator. |
 | [2MASS J15342451−3642462 · orange dwarf](objects/Gaia-6012744383779376640/) | 345-day binary; companion type unresolved. | Refit velocities and checked GALEX ultraviolet data. The measured light does not require a hot companion. |
 | [UCAC4 651-111048](objects/Gaia-1957170078000152064/) | 10.67-day binary with a ~1.25-solar-mass companion estimate. | Tested ordinary-star alternatives using UKIRT infrared flux and checked archival light curves for eclipses. |
+
+## Galaxies
+
+Follow-up on unusual galaxy images. We keep an entry when we add a measurement, verify a feature in independent images, or run a test that changes the interpretation. The numbers below are internal scan IDs, not astronomical designations. A catalog match or repeat recovery alone stays out of the index.
+
+| Object folder | What was found | What we added |
+| --- | --- | --- |
+| [#341348 · loop-shaped galaxy and companion](objects/Galaxy-341348/) | A loop-like feature next to a compact galaxy. | Verified the loop in three CFHT exposures and measured the pair’s projected separation (~17 kpc) and line-of-sight velocity difference (91 ± 17 km/s) from DESI. The cause of the loop is unresolved. |
+| [#835036 · hooked structure](objects/Galaxy-835036/) | A hooked chain with multiple brightness peaks. | Resolved the southern peaks, intervening knot, and northern lobe in independent CFHT exposures. No matched spectra establish that the lobes belong together. |
+| [#266000 · twin peaks and plume](objects/Galaxy-266000/) | Two bright peaks and a diffuse plume at a cataloged galaxy. | Measured a 2.3–2.4 arcsec peak separation in CFHT images and checked two DESI spectra. The fibers overlap and do not separately establish two nuclei. |
+| [#6223440 · curved light between two lobes](objects/Galaxy-6223440/) | Two extended lobes with apparent connecting light. | Verified the feature in three surveys and showed that it persists after subtracting two smooth light profiles. A merger is unconfirmed. |
 
 ## Files and verification
 
