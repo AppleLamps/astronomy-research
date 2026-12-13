@@ -18,7 +18,7 @@ Epoch: **2026-07-05 14:40:42.878 TDB**, ecliptic J2000. These are independent os
 
 - [Observation table](observations.csv): UTC, equatorial positions, provenance, observation IDs and fitted sky-plane residuals. Rubin alert times were converted from TAI to UTC; its alert ID column uses individual measurement IDs.
 - [Orbit and reference state](orbit.json): machine-readable fit with units, frame and epochs.
-- [Replay the fit residuals](../../#reproduce-the-residuals) with JPL DE440s.
+- [Replay the fit residuals](../../README.md#files-and-verification) with JPL DE440s.
 - [Rubin images](rubin-cutouts.webp): science, static template, and difference stamps for selected 2026 alerts. Image time labels are original Rubin MJD (TAI); the observation table uses UTC.
 
 ![Rubin science, template and difference cutouts centered on 2025 NX546 on selected dates](rubin-cutouts.webp)
