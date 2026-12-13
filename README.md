@@ -1,42 +1,99 @@
 # Apple Lamps’ Astronomy Research
 
-An object-by-object archive of this project’s astronomy contributions. Each folder adds observations, an archival linkage, an orbit extension, or an independent test that changes what the evidence supports. A catalog match or repeat recovery alone is not included. Official designations are used when known; provisional research labels are retained for cross-reference.
+An object-by-object record of what we added to public astronomy data: new measurements, archival linkages, longer observing arcs, or tests that changed the interpretation. A catalog match or repeat recovery alone does not qualify.
 
-## Earlier astronomy findings
-
-Browse the [earlier findings index](projects/earlier-findings.md) for DECam, TESS/ZTF, Subaru, Roman, Rubin and Gaia investigations. The index separates previously reported objects with added follow-up, unresolved moving-object candidates, and stellar companion hypotheses. Where verified source files were available, the object folders include the observation or fit records and telescope images.
+[Rubin Wave 6](#rubin-wave-6) · [Other reported objects](#other-previously-reported-objects) · [Moving-object candidates](#moving-object-candidates) · [Stellar companions](#stellar-companions) · [Files and verification](#files-and-verification)
 
 ## Rubin Wave 6
 
-Four 2026 Rubin tracks independently recovered four **already-designated** trans-Neptunian objects. This work linked **24 later Rubin detections** and extended all four orbits. The strongest result links an unassigned **2023 Subaru tracklet** to [2025 NH193](objects/2025-NH193/), extending its observed arc from 21 days to 2.9 years. This archive reports new associations and follow-up, not new-object discovery claims.
+Four known trans-Neptunian objects with longer arcs. Together, the fits add **24 Rubin detections** from 2026 and two earlier Subaru positions. [Website writeup](https://applelamps.dev/astronomy#rubin-wave-6).
 
-| Wave 6 | Official designation | Prior arc | Combined arc | Positions | Sky RMS |
-| --- | --- | ---: | ---: | ---: | ---: |
-| 001 | [2025 MN398](objects/2025-MN398/) | 18 days | 379.08 days | 16 | 0.122″ |
-| 002 | [2025 NL552](objects/2025-NL552/) | 17 days | 372.92 days | 17 | 0.125″ |
-| 003 | [2025 NH193](objects/2025-NH193/) | 21 days | 1065.97 days | 18 | 0.087″ |
-| 004 | [2025 NX546](objects/2025-NX546/) | 17 days | 377.88 days | 18 | 0.105″ |
+| Object folder | What was found | What we added |
+| --- | --- | --- |
+| [2025 MN398 · 001](objects/2025-MN398/) | Known TNO on a low-tilt orbit. | Added 5 Rubin positions. Arc: 18 → 379 days. |
+| [2025 NL552 · 002](objects/2025-NL552/) | Known TNO on a nearly circular orbit. | Added 7 Rubin positions. Arc: 17 → 373 days. |
+| [2025 NH193 · 003](objects/2025-NH193/) | Known TNO on an eccentric orbit that comes inside Neptune’s orbital distance. | Added 6 Rubin positions and linked 2 previously unassigned Subaru positions from 2023. Arc: 21 days → 2.9 years. |
+| [2025 NX546 · 004](objects/2025-NX546/) | Known TNO on a tilted, eccentric orbit. | Added 6 Rubin positions. Arc: 17 → 378 days. |
 
-The prior arcs describe the published MPC records queried for the analysis. The new fits are independent and have not been submitted to the MPC. See the [public writeup on applelamps.dev](https://applelamps.dev/astronomy#rubin-wave-6).
+## Other previously reported objects
 
-## How the matches were verified
+These are follow-ups to earlier reports, with credit and sources in each folder.
 
-The original discovery orbits used only 17–21 days of measurements. Projecting those short-arc fits a year forward was not a reliable way to exclude known objects. Instead, we propagated the family of solutions allowed by the 2026 data back to the recorded epochs of cataloged outer-solar-system objects. Matching candidates were then checked against individual MPC observations and tested with held-out data. The fit used topocentric sight lines, light-time corrections, a JPL DE440s planetary ephemeris, and solar and planetary gravity.
+| Object folder | What was found | What we added |
+| --- | --- | --- |
+| [TESS TNO-2 (P9c0001)](objects/TESS-TNO-2/) | Independently found the same TNO reported by Han et al. | Measured it on 68 ZTF nights outside the original paper’s stack window at S/N ≥ 5; tested Neptune’s 3:1 resonance. |
+| [2025 NK497 (Wave 5 #2)](objects/2025-NK497/) | Known TNO with an extreme short-arc fit. | Added 10 later Rubin positions. The ~492-day fit gives a semimajor axis near 45 AU. |
+| [R122S01 (Wave 4 #1)](objects/R122S01/) | Previously reported retrograde object, also called H010265. | Tested Neptune’s 1:1 resonance. The best fit and 24 of 25 alternatives did not stay locked. |
 
-Each report separates published observations from the data independently associated here. Sky RMS is the root mean square of the two-dimensional sky-plane residual, with the RA component multiplied by cos(declination). Model values are nominal; precision of printed digits is not a measurement uncertainty.
+## Moving-object candidates
 
-## Reproduce the residuals
+These are research candidates or linkages, not claims of first discovery or official designations.
 
-Download [JPL’s DE440s kernel](https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp), install `requirements.txt` into a Python environment, and run:
+### TESS, ZTF, and DECam
+
+| Object folder | What was found | What we added |
+| --- | --- | --- |
+| [P9c0002](objects/P9c0002/) | Multi-season TNO candidate; no designation verified. | Found 16 individual sky images. The combined span is 11.9 years; the individual images predict later ZTF stacks. |
+| [DECam Cand 2](objects/DECam-Cand-2/) | Mover matching two unlinked MPC tracklets. | Linked the tracklets and recovered the April 30 pair. Arc: 2.97 → 6.96 days. |
+| [DECam Cand 3](objects/DECam-Cand-3/) | Centaur-like candidate with a provisional 56-year orbit. | Recovered four 2013 images. Arc: 9.94 → 381.84 days; 26 positions. |
+| [DECam Virgo A](objects/DECam-Virgo-A/) | Single-season moving-object candidate. | Measured 3 more exposures on existing nights, bringing the total to 12. |
+| [DECam Virgo B](objects/DECam-Virgo-B/) | Single-season moving-object candidate. | Added 8 positions, including a fourth observing night. |
+| [DECam Ecliptic C](objects/DECam-Ecliptic-C/) | Short track that admits two very different orbits. | Showed that both prograde and retrograde fits are viable. The direction remains unknown. |
+| [DECam Ecliptic D](objects/DECam-Ecliptic-D/) | Single-season moving-object candidate. | Combined 5 images into 1 fourth-night position. Arc: 2.03 → 2.96 days. |
+| [August 2017 DECam mover](objects/DECam-2017-August/) | Real moving source; no secure second season. | Measured the motion in the images and ruled out the strongest apparent later matches. |
+| [DECam H407552](objects/DECam-H407552/) | March 2014 track linked to earlier MPC records. | Combined 13 distinct exposures. A late point still needs pixel verification. |
+
+### Rubin Wave 5 candidates
+
+| Object folder | What was found | What we added |
+| --- | --- | --- |
+| [Wave 5 #1 (W5_RUBIN_001)](objects/W5-RUBIN-001/) | Centaur candidate at about 17.7 AU. | Refit 16 alerts over 31 days and found that the proposed Uranus resonance is not robust. |
+| [Wave 5 #3 (W5_RUBIN_003)](objects/W5-RUBIN-003/) | Distant candidate at about 44.9 AU. | Linked and refit 5 alerts on 4 nights across 142 days. |
+
+### Subaru archival linkages
+
+Each candidate links three previously isolated MPC tracklets. No fourth night or official identification is claimed.
+
+| Object folder | What was found | What we added |
+| --- | --- | --- |
+| [Subaru L10](objects/Subaru-L10/) | Distant candidate at roughly 38 AU. | Linked and independently refit 13 positions over 36 days. |
+| [Subaru L12](objects/Subaru-L12/) | Distant candidate at roughly 30 AU. | Linked 12 positions over 36 days. |
+| [Subaru L18](objects/Subaru-L18/) | Distant candidate at roughly 37 AU. | Linked 11 positions over 35 days. |
+| [Subaru L19](objects/Subaru-L19/) | Distant candidate at roughly 40 AU. | Linked 14 positions over 26 days. |
+| [Subaru L22](objects/Subaru-L22/) | Distant candidate at roughly 37 AU. | Linked 12 positions over 31 days. |
+| [Subaru L34](objects/Subaru-L34/) | Distant candidate at roughly 37 AU. | Linked 10 positions over 38 days. |
+
+### Roman Program 1083
+
+One observing epoch. Motion can be verified without establishing a unique orbit.
+
+| Object folder | What was found | What we added |
+| --- | --- | --- |
+| [Roman L1-001](objects/Roman-L1-001/) | High-inclination asteroid candidate, about 1.9 AU from the Sun. | Measured the trail in 102 exposures and used curvature to constrain distance and tilt. |
+| [Roman L1-002](objects/Roman-L1-002/) | Real mover; orbit not pinned down. | Measured 39 exposures and quantified how small visit offsets change the fit. |
+| [Roman L1-017](objects/Roman-L1-017/) | Mover with a missing middle visit in its original track. | Recovered the trail in 43 of 48 F106 frames at S/N ≥ 5. |
+| [Roman O149](objects/Roman-O149/) | Strong distant-mover candidate. | Tested per-visit offsets; the distant fit held up, but DECam did not verify a second epoch. |
+| [Roman O124](objects/Roman-O124/) | Clear moving point source. | A fit allowing independent visit offsets favored a distant orbit family. |
+| [Roman O125](objects/Roman-O125/) | Distant-mover candidate. | Refit the track and rejected a nearby MPC tracklet whose speed did not match. |
+
+## Stellar companions
+
+The stars are cataloged; none of these studies identifies a confirmed compact remnant.
+
+| Object folder | What was found | What we added |
+| --- | --- | --- |
+| [TIC 94634801 · red giant](objects/Gaia-5369309453349923456/) | Binary with a model-dependent companion mass. | Refit Gaia velocities and used TESS pixels to rule out the apparent oscillation as a reliable mass indicator. |
+| [2MASS J15342451−3642462 · orange dwarf](objects/Gaia-6012744383779376640/) | 345-day binary; companion type unresolved. | Refit velocities and checked GALEX ultraviolet data. The measured light does not require a hot companion. |
+| [UCAC4 651-111048](objects/Gaia-1957170078000152064/) | 10.67-day binary with a ~1.25-solar-mass companion estimate. | Tested ordinary-star alternatives using UKIRT infrared flux and checked archival light curves for eclipses. |
+
+## Files and verification
+
+Start with the linked folder’s `README.md` for the evidence, limits, and source credits. Where available, the folder also includes observations (`.csv`), orbit or fit files (`.json`), and telescope images. Individual exposures, stacked detections, and proposed linkages are labeled separately.
+
+For Wave 6, the fits combine published MPC astrometry with the additional measurements. To reproduce the reported sky-plane residuals, install [the Python dependencies](requirements.txt), download [JPL DE440s](https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp), and run:
 
 ```sh
 python tools/verify_orbit.py --kernel /path/to/de440s.bsp
 ```
 
-This propagates the released state vectors and checks the reported residuals against the observation tables. It does not rerun the blind search or refit the orbit. The archive intentionally omits survey data dumps and the outdated preliminary candidate fits.
-
-## Sources
-
-- [Minor Planet Center](https://minorplanetcenter.net/) for designated astrometry and the [Isolated Tracklet File](https://docs.minorplanetcenter.net/mpc-ops-docs/identifications/#the-isolated-tracklet-file-itf).
-- [Vera C. Rubin Observatory](https://rubinobservatory.org/) for LSST alert detections, via the [Fink broker](https://fink-portal.org/).
-- Subaru archival astrometry as distributed by the MPC; JPL for the DE440s planetary ephemeris.
+This propagates the released state vectors and checks the residuals. It does not repeat the blind search or refit the orbits. The archive is not an MPC submission.
