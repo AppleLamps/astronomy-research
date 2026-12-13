@@ -1,0 +1,42 @@
+{
+  "mpc_designation": "2025 NL552",
+  "research_label": "W6_RUBIN_002",
+  "status": "Known object; independent recovery and arc extension",
+  "state_epoch_mjd_tdb": 61227.17587599261,
+  "state_frame": "Heliocentric equatorial J2000",
+  "state_order": [
+    "x_au",
+    "y_au",
+    "z_au",
+    "vx_au_per_day",
+    "vy_au_per_day",
+    "vz_au_per_day"
+  ],
+  "state": [
+    21.073198755996817,
+    -33.66937954446328,
+    -17.968547565690017,
+    0.002301925903329828,
+    0.0011237217750017206,
+    0.0005475108395011719
+  ],
+  "elements_epoch_iso_tdb": "2026-07-06T04:13:15.686",
+  "elements_frame": "Heliocentric ecliptic J2000, osculating",
+  "elements": {
+    "a_au": 44.07426238574464,
+    "e": 0.013097083190003474,
+    "q_au": 43.4970181047405,
+    "Q_au": 44.65150666674878,
+    "inclination_deg": 4.253789859070095,
+    "heliocentric_distance_at_elements_epoch_au": 43.595590675426486,
+    "nominal_kepler_period_years": 292.6021946483147
+  },
+  "observations_total": 17,
+  "observation_span_days": 372.91719432870013,
+  "original_published_observations": 10,
+  "original_published_span_days": 16.72532089120068,
+  "wave6_rubin_observations": 7,
+  "subaru_itf_observations": 0,
+  "rms_sky_arcsec": 0.12542319223912388,
+  "model": "JPL DE440s; Newtonian Sun and planets, Earth-Moon barycenter, topocentric parallax, iterated light time."
+}
